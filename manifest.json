@@ -1,0 +1,16 @@
+{
+  "name": "Rota Receita",
+  "short_name": "Rota Receita",
+  "description": "App de estudos para o concurso de Auditor-Fiscal da Receita Federal 2026: plano semanal, edital verticalizado, treino e leis na íntegra.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F6FC",
+  "theme_color": "#001E9B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

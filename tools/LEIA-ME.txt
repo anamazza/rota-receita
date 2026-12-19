@@ -1,0 +1,19 @@
+Rota Receita - ferramentas de montagem
+
+Rodar sempre na raiz do app (a pasta que tem index.html).
+
+rota_template.html      modelo do app; os dados entram nos marcadores __DADOS__, __TREINO__, __LEIS__ e __VER__
+dados/dados.json        edital em arvore + plano de 13 semanas (gerado por dados_app.py a partir de content.json e plano.py)
+dados/treino.json       cartoes e questoes iniciais (escritos a mao)
+dados/leis-indice.json  indice das normas (gerado por baixa_leis.py)
+baixa_leis.py           baixa as normas do Planalto, tira os trechos revogados e grava leis/<slug>.json
+monta_rota.py           junta modelo + dados e grava index.html
+build_sw.py             gera sw.js com a versao do cache (rodar depois de qualquer mudanca)
+faz_icones.py           gera os icones
+
+Remontar o app:
+  python -I tools/monta_rota.py tools/rota_template.html tools/dados/dados.json tools/dados/treino.json tools/dados/leis-indice.json index.html "dd/mm/aaaa (vN)"
+  python -I tools/build_sw.py
+
+Atualizar as leis (gera <saida>/leis/*.json e <saida>/leis-indice.json; copiar para leis/ e tools/dados/):
+  python -I -X utf8 tools/baixa_leis.py <pasta temporaria para o HTML bruto> <pasta de saida>

@@ -1,0 +1,281 @@
+[
+{
+"s": "cf",
+"c": "Constituição Federal",
+"n": "Constituição da República Federativa do Brasil de 1988",
+"u": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+"g": "Constituição",
+"a": 434,
+"kb": 749
+},
+{
+"s": "ctn",
+"c": "CTN – Lei 5.172/1966",
+"n": "Código Tributário Nacional (Lei nº 5.172/1966)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+"g": "Direito Tributário",
+"a": 231,
+"kb": 146
+},
+{
+"s": "lc225",
+"c": "LC 225/2026",
+"n": "Código de Defesa do Contribuinte (Lei Complementar nº 225/2026)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp225.htm",
+"g": "Direito Tributário",
+"a": 58,
+"kb": 72
+},
+{
+"s": "d70235",
+"c": "Decreto 70.235/1972",
+"n": "Processo Administrativo Fiscal (Decreto nº 70.235/1972)",
+"u": "https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm",
+"g": "Direito Tributário",
+"a": 74,
+"kb": 48
+},
+{
+"s": "l8137",
+"c": "Lei 8.137/1990",
+"n": "Crimes contra a ordem tributária (Lei nº 8.137/1990)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm",
+"g": "Direito Tributário",
+"a": 19,
+"kb": 13
+},
+{
+"s": "l4729",
+"c": "Lei 4.729/1965",
+"n": "Crime de sonegação fiscal (Lei nº 4.729/1965)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l4729.htm",
+"g": "Direito Tributário",
+"a": 10,
+"kb": 5
+},
+{
+"s": "l8397",
+"c": "Lei 8.397/1992",
+"n": "Medida cautelar fiscal (Lei nº 8.397/1992)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l8397.htm",
+"g": "Direito Tributário",
+"a": 20,
+"kb": 8
+},
+{
+"s": "lc105",
+"c": "LC 105/2001",
+"n": "Sigilo das operações de instituições financeiras (LC nº 105/2001)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm",
+"g": "Auditoria",
+"a": 13,
+"kb": 15
+},
+{
+"s": "lc214",
+"c": "LC 214/2025",
+"n": "IBS, CBS e Imposto Seletivo (Lei Complementar nº 214/2025)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+"g": "Legislação Tributária",
+"a": 579,
+"kb": 871
+},
+{
+"s": "rir",
+"c": "RIR – Decreto 9.580/2018",
+"n": "Regulamento do Imposto sobre a Renda (Decreto nº 9.580/2018)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm",
+"g": "Legislação Tributária",
+"a": 1055,
+"kb": 1213
+},
+{
+"s": "l9718",
+"c": "Lei 9.718/1998",
+"n": "PIS/Pasep e Cofins – regime cumulativo (Lei nº 9.718/1998)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l9718compilada.htm",
+"g": "Legislação Tributária",
+"a": 20,
+"kb": 32
+},
+{
+"s": "l10637",
+"c": "Lei 10.637/2002",
+"n": "PIS/Pasep não cumulativo (Lei nº 10.637/2002)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10637.htm",
+"g": "Legislação Tributária",
+"a": 57,
+"kb": 71
+},
+{
+"s": "l10833",
+"c": "Lei 10.833/2003",
+"n": "Cofins não cumulativa (Lei nº 10.833/2003)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.833.htm",
+"g": "Legislação Tributária",
+"a": 85,
+"kb": 141
+},
+{
+"s": "ripi",
+"c": "RIPI – Decreto 7.212/2010",
+"n": "Regulamento do IPI (Decreto nº 7.212/2010)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7212.htm",
+"g": "Legislação Tributária",
+"a": 606,
+"kb": 637
+},
+{
+"s": "d6306",
+"c": "Decreto 6.306/2007",
+"n": "Regulamento do IOF (Decreto nº 6.306/2007)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6306.htm",
+"g": "Legislação Tributária",
+"a": 72,
+"kb": 111
+},
+{
+"s": "l9393",
+"c": "Lei 9.393/1996",
+"n": "ITR (Lei nº 9.393/1996)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l9393.htm",
+"g": "Legislação Tributária",
+"a": 25,
+"kb": 22
+},
+{
+"s": "l10336",
+"c": "Lei 10.336/2001",
+"n": "CIDE-Combustíveis (Lei nº 10.336/2001)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10336.htm",
+"g": "Legislação Tributária",
+"a": 19,
+"kb": 26
+},
+{
+"s": "lc123",
+"c": "LC 123/2006",
+"n": "Simples Nacional (Lei Complementar nº 123/2006)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+"g": "Legislação Tributária",
+"a": 134,
+"kb": 233
+},
+{
+"s": "ra",
+"c": "Regulamento Aduaneiro",
+"n": "Regulamento Aduaneiro (Decreto nº 6.759/2009)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6759.htm",
+"g": "Legislação Aduaneira",
+"a": 834,
+"kb": 668
+},
+{
+"s": "dl37",
+"c": "Decreto-Lei 37/1966",
+"n": "Imposto de Importação e serviços aduaneiros (Decreto-Lei nº 37/1966)",
+"u": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm",
+"g": "Legislação Aduaneira",
+"a": 152,
+"kb": 110
+},
+{
+"s": "dl1455",
+"c": "Decreto-Lei 1.455/1976",
+"n": "Bagagem, perdimento e lojas francas (Decreto-Lei nº 1.455/1976)",
+"u": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1455.htm",
+"g": "Legislação Aduaneira",
+"a": 43,
+"kb": 38
+},
+{
+"s": "l8212",
+"c": "Lei 8.212/1991",
+"n": "Organização da Seguridade Social e Plano de Custeio (Lei nº 8.212/1991)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+"g": "Direito Previdenciário",
+"a": 94,
+"kb": 154
+},
+{
+"s": "d3048",
+"c": "Decreto 3.048/1999",
+"n": "Regulamento da Previdência Social (Decreto nº 3.048/1999)",
+"u": "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm",
+"g": "Direito Previdenciário",
+"a": 421,
+"kb": 622
+},
+{
+"s": "l6404",
+"c": "Lei 6.404/1976",
+"n": "Lei das Sociedades por Ações (Lei nº 6.404/1976)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm",
+"g": "Contabilidade",
+"a": 305,
+"kb": 302
+},
+{
+"s": "l8112",
+"c": "Lei 8.112/1990",
+"n": "Regime jurídico dos servidores federais (Lei nº 8.112/1990)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+"g": "Direito Administrativo",
+"a": 252,
+"kb": 152
+},
+{
+"s": "l9784",
+"c": "Lei 9.784/1999",
+"n": "Processo administrativo federal (Lei nº 9.784/1999)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+"g": "Direito Administrativo",
+"a": 80,
+"kb": 34
+},
+{
+"s": "l8429",
+"c": "Lei 8.429/1992",
+"n": "Improbidade administrativa (Lei nº 8.429/1992)",
+"u": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+"g": "Direito Administrativo",
+"a": 31,
+"kb": 59
+},
+{
+"s": "l14133",
+"c": "Lei 14.133/2021",
+"n": "Licitações e contratos administrativos (Lei nº 14.133/2021)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+"g": "Direito Administrativo",
+"a": 208,
+"kb": 278
+},
+{
+"s": "l11107",
+"c": "Lei 11.107/2005",
+"n": "Consórcios públicos (Lei nº 11.107/2005)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm",
+"g": "Direito Administrativo",
+"a": 22,
+"kb": 20
+},
+{
+"s": "l13709",
+"c": "LGPD – Lei 13.709/2018",
+"n": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+"g": "Direito Administrativo",
+"a": 79,
+"kb": 82
+},
+{
+"s": "l12527",
+"c": "LAI – Lei 12.527/2011",
+"n": "Lei de Acesso à Informação (Lei nº 12.527/2011)",
+"u": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+"g": "Direito Administrativo",
+"a": 49,
+"kb": 43
+}
+]
